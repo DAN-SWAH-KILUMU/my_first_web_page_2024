@@ -1,75 +1,96 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <!-- Basic -->
-  <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <!-- Mobile Metas -->
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <!-- Site Metas -->
-  <meta name="keywords" content="" />
-  <meta name="description" content="" />
-  <meta name="author" content="" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet the mission and ideas behind CORE Engineering.">
+  <title>About | CORE Engineering</title>
   <link rel="stylesheet" href="../css/styles.css">
-
-  <title>Fundamentals of Computer Engineering - About page</title>
 </head>
 <body>
-  <header class="container">
-    <div class="header-content">
-      <div class="header-title">Webpage Header</div>
-      <nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="CORE Engineering home">
+        <span class="brand-icon" aria-hidden="true">CE</span>
+        <span class="brand-copy"><strong>CORE</strong><small>ENGINEERING</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
         <a href="../index.html">Home</a>
-        <a href="about.html" class="active">About</a>
-        <a href="#">Contact</a>
+        <a href="about.html" class="active" aria-current="page">About</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
-  <main class="container">
-    <div class="content about-section">
-      <h1>About Fundamentals of Computer Engineering</h1>
-      <p>Welcome to the <strong>Fundamentals of Computer Engineering</strong> webpage, a comprehensive platform dedicated to exploring the core principles and cutting-edge advancements in computer engineering. Whether you are a student, professional, or enthusiast, this site is designed to provide you with the resources, insights, and inspiration needed to thrive in this ever-evolving field.</p>
-      <h2>What We Offer</h2>
-      <ul>
-        <li><strong>Educational Resources:</strong> Access fundamental concepts and advanced topics in computer engineering, ranging from hardware design to software development.</li>
-        <li><strong>Interactive Content:</strong> Stay engaged with our dynamic visuals, tutorials, and tools to enhance your learning experience.</li>
-        <li><strong>Expert Guidance:</strong> Gain valuable knowledge from industry experts and seasoned educators, helping you bridge the gap between theory and practical application.</li>
-      </ul>
-      <h2>Our Mission</h2>
-      <p><strong>Our mission</strong> is to empower individuals by fostering a deeper understanding of computer engineering principles. We strive to create a hub where knowledge meets innovation, paving the way for groundbreaking ideas and solutions.</p>
-      <h2>Why Choose Us?</h2>
-      <ul>
-        <li><strong>Up-to-Date Information:</strong> Stay informed with the latest trends, technologies, and best practices in the field.</li>
-        <li><strong>Community Focus:</strong> Join a vibrant community of learners and professionals who share your passion for computer engineering.</li>
-        <li><strong>Accessibility:</strong> Designed to be user-friendly, this site ensures that high-quality content is available to everyone, everywhere.</li>
-      </ul>
-    </div>
-    <div class="menu">
-      <div class="menu-content">
-        <div class="menu-item">
-          <svg class="menu-icon" viewBox="0 0 40 40" aria-hidden="true">
-            <path d="M20 2C11.7 2 5 8.7 5 17c0 10.7 15 21 15 21s15-10.3 15-21C35 8.7 28.3 2 20 2zm0 21a6 6 0 1 1 0-12 6 6 0 0 1 0 12z"/>
-          </svg>
-          <p>Location</p>
-        </div>
-        <div class="menu-item">
-          <svg class="menu-icon" viewBox="0 0 40 40" aria-hidden="true">
-            <path d="M10.6 3.5 16 2l4 9-4.2 3.4a24 24 0 0 0 9.8 9.8L29 20l9 4-1.5 5.4c-.7 2.5-3.1 4.1-5.7 3.8C17.9 31.5 8.5 22.1 6.8 9.2c-.3-2.6 1.3-5 3.8-5.7z"/>
-          </svg>
-          <p>+02 1234567890</p>
-        </div>
-        <div class="menu-item">
-          <svg class="menu-icon" viewBox="0 0 40 40" aria-hidden="true">
-            <path d="M4 8h32a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2zm16 13L4 11v19h32V11L20 21zm0-2 14-9H6l14 9z"/>
-          </svg>
-          <p>demo@gmail.com</p>
-        </div>
+
+  <main class="container about-main">
+    <section class="about-intro" aria-labelledby="about-title">
+      <p class="eyebrow"><span class="eyebrow-line"></span>About CORE Engineering</p>
+      <h1 id="about-title">Curious minds.<br><span>Bold engineering.</span></h1>
+      <p>Welcome to CORE Engineering, a place to explore the principles and possibilities shaping computer engineering. Whether you are a student, professional, or enthusiast, find the resources and inspiration to thrive in this ever-evolving field.</p>
+    </section>
+
+    <section aria-labelledby="offer-heading">
+      <div class="section-heading">
+        <h2 id="offer-heading">What we offer</h2>
+        <p>Big ideas become real when knowledge, creativity, and people come together.</p>
       </div>
-    </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-number">01</span>
+          <h3>Learn the foundations</h3>
+          <p>Explore essential concepts and advanced topics, from hardware design to software development.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">02</span>
+          <h3>Make it interactive</h3>
+          <p>Stay engaged with dynamic visuals, practical tutorials, and tools that make learning hands-on.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">03</span>
+          <h3>Grow with guidance</h3>
+          <p>Bridge theory and practice with insights inspired by educators and engineering professionals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mission-panel" aria-labelledby="mission-heading">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-line"></span>Why we are here</p>
+        <h2 id="mission-heading">Knowledge meets innovation.</h2>
+        <p>Our mission is to make computer engineering easier to explore and more exciting to understand. We want to empower people to turn a deeper understanding of technology into thoughtful ideas and real solutions.</p>
+      </div>
+      <ul class="mission-list" aria-label="What makes CORE Engineering different">
+        <li><span><strong>Up-to-date thinking:</strong> Stay curious about new trends, technologies, and good practices.</span></li>
+        <li><span><strong>Community focused:</strong> Learn alongside people who share a passion for engineering.</span></li>
+        <li><span><strong>Open to everyone:</strong> Discover clear, welcoming content wherever you are in your journey.</span></li>
+      </ul>
+    </section>
   </main>
-  <footer class="footer-section">
-    <p>&copy; 2024 All Rights Reserved. Design by <a href="#">Moisés Martínez</a></p>
+
+  <section class="contact-strip container" id="contact" aria-labelledby="contact-heading">
+    <div class="contact-intro">
+      <span>Keep the conversation going</span>
+      <h2 id="contact-heading">Connect with us</h2>
+    </div>
+    <a class="contact-card" href="../index.html">
+      <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.3 7-11a7 7 0 1 0-14 0c0 5.7 7 11 7 11Z"/><circle cx="12" cy="10" r="2.3"/></svg>
+      <span>Learn from anywhere</span>
+    </a>
+    <a class="contact-card" href="tel:+021234567890">
+      <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 3.5 10 8l-2 2a14 14 0 0 0 6 6l2-2 4.5 2.8-.8 3.1a2 2 0 0 1-2.2 1.5A17 17 0 0 1 3.6 7.3a2 2 0 0 1 1.5-2.2l2.1-.6Z"/></svg>
+      <span>+02 1234567890</span>
+    </a>
+    <a class="contact-card" href="mailto:demo@gmail.com">
+      <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+      <span>demo@gmail.com</span>
+    </a>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2024 CORE Engineering. Built for curious minds.</p>
+      <a href="mailto:demo@gmail.com">Say hello <span aria-hidden="true">&rarr;</span></a>
+    </div>
   </footer>
 </body>
 </html>
